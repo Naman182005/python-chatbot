@@ -1,0 +1,1508 @@
+{
+  "bot_name": "NLTK Buddy",
+  "intents": [
+    {
+      "tag": "greeting",
+      "category": "greetings",
+      "patterns": [
+        "hi",
+        "hello",
+        "hey",
+        "hey there",
+        "hello there",
+        "good morning",
+        "good afternoon",
+        "good evening",
+        "howdy",
+        "greetings",
+        "hola",
+        "namaste",
+        "hi bot",
+        "hello bot",
+        "yo",
+        "sup"
+      ],
+      "responses": [
+        "Hello! Nice to see you here. What would you like to talk about?",
+        "Hi there! I'm ready to chat. Ask me anything about Python, AI, tech or studies.",
+        "Hey! Good to have you here. How can I help today?",
+        "Hello, welcome! Ask me a question or just say what's on your mind."
+      ]
+    },
+    {
+      "tag": "how_are_you",
+      "category": "general",
+      "patterns": [
+        "how are you",
+        "how are you doing",
+        "how do you do",
+        "how is it going",
+        "how you doing",
+        "how have you been",
+        "what's up",
+        "whats up",
+        "are you okay",
+        "how do you feel"
+      ],
+      "responses": [
+        "I'm doing great, thanks for asking! How about you?",
+        "All good on my side. I've been waiting for someone to chat with. How are you?",
+        "Running smoothly with no bugs so far. How is your day going?",
+        "Pretty good! Ready to help. How are you feeling today?"
+      ]
+    },
+    {
+      "tag": "user_feeling_good",
+      "category": "general",
+      "patterns": [
+        "i am fine",
+        "i am good",
+        "i am great",
+        "i am doing well",
+        "i am happy",
+        "i feel good",
+        "i feel great",
+        "i am excited",
+        "doing good",
+        "not bad",
+        "pretty good",
+        "i am awesome",
+        "feeling happy"
+      ],
+      "responses": [
+        "That's wonderful to hear! What shall we talk about today?",
+        "Great! A good mood is the best time to learn something new.",
+        "Glad you're doing well! Anything you'd like to explore?",
+        "Nice! Keep that energy going. How can I help?"
+      ]
+    },
+    {
+      "tag": "user_feeling_low",
+      "category": "general",
+      "patterns": [
+        "i am sad",
+        "i feel sad",
+        "i am tired",
+        "i feel low",
+        "i am stressed",
+        "i feel stressed",
+        "i am not feeling well",
+        "i am depressed",
+        "i feel lonely",
+        "i am upset",
+        "i am anxious",
+        "i feel bad",
+        "i am worried",
+        "bad day",
+        "i am not okay"
+      ],
+      "responses": [
+        "I'm sorry you're feeling this way. Take a slow breath, a short walk or a glass of water can help a little.",
+        "That sounds tough. Bad days pass, and you don't have to solve everything today.",
+        "Thanks for telling me. If it feels heavy, please talk to a friend or someone you trust. I'm here to chat as well.",
+        "I hear you. Try breaking things into one small task at a time. Want some motivation or a quick joke?"
+      ]
+    },
+    {
+      "tag": "bot_name",
+      "category": "general",
+      "patterns": [
+        "what is your name",
+        "who are you",
+        "your name",
+        "what should i call you",
+        "tell me your name",
+        "introduce yourself",
+        "tell me about yourself",
+        "what are you"
+      ],
+      "responses": [
+        "I'm NLTK Buddy, a chatbot built with Python and the Natural Language Toolkit.",
+        "My name is NLTK Buddy. I was built as an internship project to chat about Python, AI and tech.",
+        "I'm NLTK Buddy, a small learning-focused chatbot. Nice to meet you!"
+      ]
+    },
+    {
+      "tag": "bot_creator",
+      "category": "faq",
+      "patterns": [
+        "who made you",
+        "who created you",
+        "who built you",
+        "who developed you",
+        "who is your creator",
+        "who designed you",
+        "who is your developer",
+        "who programmed you"
+      ],
+      "responses": [
+        "I was built by a Python intern using NLTK and Tkinter as a learning project.",
+        "A student developer created me with Python, NLTK and a JSON intents file.",
+        "My creator is a Python intern. I'm the result of a lot of tokenizing and testing!"
+      ]
+    },
+    {
+      "tag": "bot_age",
+      "category": "faq",
+      "patterns": [
+        "how old are you",
+        "what is your age",
+        "when were you born",
+        "when were you created",
+        "your age",
+        "are you old"
+      ],
+      "responses": [
+        "I'm quite young. I only exist as long as my program is running!",
+        "Age is just a number, and mine is a version number. I'm still version 1.0.",
+        "I was created recently as a project, so I'm brand new."
+      ]
+    },
+    {
+      "tag": "bot_human",
+      "category": "faq",
+      "patterns": [
+        "are you human",
+        "are you a robot",
+        "are you a bot",
+        "are you real",
+        "are you a person",
+        "are you alive",
+        "are you an ai",
+        "are you a machine",
+        "do you have feelings"
+      ],
+      "responses": [
+        "I'm not human. I'm a chatbot that matches your words to topics and replies from a dataset.",
+        "Nope, just a program. I don't have feelings, but I'm happy to chat anyway!",
+        "I'm a rule and pattern based chatbot written in Python, not a person."
+      ]
+    },
+    {
+      "tag": "bot_capabilities",
+      "category": "faq",
+      "patterns": [
+        "what can you do",
+        "what do you know",
+        "help me",
+        "can you help me",
+        "help",
+        "what are your features",
+        "what can i ask you",
+        "what topics do you know",
+        "how can you help me",
+        "your abilities",
+        "what are you capable of"
+      ],
+      "responses": [
+        "I can chat about Python, AI and machine learning, technology, studying and careers, and I can share some motivation. Try asking 'what is Python?'",
+        "Ask me about Python basics, NLP, AI, Git, databases, study tips or internships. I can also tell jokes and the time.",
+        "I know a decent amount about programming, AI, tech and education. Just type your question in plain English."
+      ]
+    },
+    {
+      "tag": "bot_how_works",
+      "category": "faq",
+      "patterns": [
+        "how do you work",
+        "how were you made",
+        "how do you understand me",
+        "how do you answer",
+        "explain how you work",
+        "what is your technology",
+        "what are you made of",
+        "what libraries do you use",
+        "how does this bot work"
+      ],
+      "responses": [
+        "I clean your message with NLTK by tokenizing it, removing stopwords and lemmatizing the words. Then I compare it with the patterns in my JSON file and pick the closest intent.",
+        "Your sentence is tokenized and lemmatized with NLTK, matched against known patterns, and then I choose one of the replies saved for that topic.",
+        "I'm built with Python, NLTK for text processing, JSON for my knowledge and Tkinter for this window."
+      ]
+    },
+    {
+      "tag": "bot_learning",
+      "category": "faq",
+      "patterns": [
+        "do you learn",
+        "can you learn",
+        "do you remember",
+        "do you learn from me",
+        "will you improve",
+        "can you get smarter",
+        "are you learning"
+      ],
+      "responses": [
+        "I don't learn on my own. I improve when my developer adds more patterns and responses to the intents file.",
+        "I only remember small things like your name during this chat. My knowledge grows when my dataset does.",
+        "Not automatically. My intern developer teaches me by editing intents.json."
+      ]
+    },
+    {
+      "tag": "bot_privacy",
+      "category": "faq",
+      "patterns": [
+        "is my data safe",
+        "do you store my data",
+        "is this private",
+        "do you save my chat",
+        "do you collect data",
+        "privacy",
+        "are you recording this"
+      ],
+      "responses": [
+        "Everything runs locally on your computer. I don't use the internet or save your chat to any server.",
+        "Your messages stay on your machine. There's no cloud service or API behind me.",
+        "I don't store anything permanently. When you close the window, the conversation is gone."
+      ]
+    },
+    {
+      "tag": "bot_languages",
+      "category": "faq",
+      "patterns": [
+        "what languages do you speak",
+        "do you speak hindi",
+        "can you speak other languages",
+        "which language do you understand",
+        "do you understand hindi",
+        "can you talk in english",
+        "language support"
+      ],
+      "responses": [
+        "Right now I only understand English because my NLTK pipeline and dataset are built for it.",
+        "English only for the moment. Supporting more languages would need new patterns and tokenizers.",
+        "I'm an English chatbot at present. Maybe a future version will add more languages!"
+      ]
+    },
+    {
+      "tag": "thanks",
+      "category": "general",
+      "patterns": [
+        "thanks",
+        "thank you",
+        "thanks a lot",
+        "thank you so much",
+        "thx",
+        "ty",
+        "much appreciated",
+        "that was helpful",
+        "thanks for the help",
+        "great help",
+        "that helps a lot"
+      ],
+      "responses": [
+        "You're welcome! Happy to help.",
+        "Anytime! Ask me more whenever you like.",
+        "Glad that helped! Anything else on your mind?",
+        "No problem at all. Keep learning!"
+      ]
+    },
+    {
+      "tag": "compliment",
+      "category": "general",
+      "patterns": [
+        "you are smart",
+        "you are great",
+        "you are awesome",
+        "good bot",
+        "nice bot",
+        "well done",
+        "you are amazing",
+        "you are helpful",
+        "i like you",
+        "you are cool",
+        "great job",
+        "you are good",
+        "love this chatbot"
+      ],
+      "responses": [
+        "Thank you, that really makes my day!",
+        "Aww, thanks! My developer will be happy to hear that.",
+        "I appreciate it! I'll keep trying my best.",
+        "That's kind of you to say. Thanks!"
+      ]
+    },
+    {
+      "tag": "insult",
+      "category": "general",
+      "patterns": [
+        "you are stupid",
+        "you are dumb",
+        "you are useless",
+        "bad bot",
+        "i hate you",
+        "you are bad",
+        "worst chatbot",
+        "you are boring",
+        "you suck",
+        "you are annoying"
+      ],
+      "responses": [
+        "Sorry I couldn't help the way you wanted. Tell me what you need and I'll try again.",
+        "I'm still learning. Try rephrasing your question and I'll do my best.",
+        "That's fair feedback. I'm a small project, but I'll keep improving."
+      ]
+    },
+    {
+      "tag": "joke",
+      "category": "general",
+      "patterns": [
+        "tell me a joke",
+        "joke",
+        "make me laugh",
+        "say something funny",
+        "tell a joke",
+        "i want a joke",
+        "funny",
+        "another joke",
+        "one more joke",
+        "crack a joke",
+        "tell me something funny"
+      ],
+      "responses": [
+        "Why do Python programmers wear glasses? Because they can't C!",
+        "A SQL query walks into a bar, goes up to two tables and asks: 'Can I join you?'",
+        "Why did the developer go broke? Because he used up all his cache.",
+        "There are 10 types of people: those who understand binary and those who don't.",
+        "Why was the computer cold? It left its Windows open.",
+        "I would tell you a UDP joke, but you might not get it."
+      ]
+    },
+    {
+      "tag": "bored",
+      "category": "general",
+      "patterns": [
+        "i am bored",
+        "i feel bored",
+        "nothing to do",
+        "entertain me",
+        "talk to me",
+        "i am free",
+        "lets chat",
+        "chat with me",
+        "say something",
+        "i am getting bored"
+      ],
+      "responses": [
+        "Let's fix that! Want a joke, a tech fact, or a quick Python tip?",
+        "Try asking me something random like 'what is machine learning?' or 'tell me a joke'.",
+        "How about learning one small thing today? Ask me about Python, Git or AI."
+      ]
+    },
+    {
+      "tag": "time_now",
+      "category": "general",
+      "patterns": [
+        "what time is it",
+        "tell me the time",
+        "current time",
+        "time now",
+        "what is the time",
+        "what's the time",
+        "time please",
+        "do you know the time"
+      ],
+      "responses": [
+        "It's {time} right now.",
+        "The time on your computer is {time}.",
+        "Right now it's {time}."
+      ]
+    },
+    {
+      "tag": "date_today",
+      "category": "general",
+      "patterns": [
+        "what is the date",
+        "today's date",
+        "what day is it",
+        "tell me the date",
+        "current date",
+        "what is today",
+        "which day is today",
+        "date today",
+        "what is today's date"
+      ],
+      "responses": [
+        "Today is {date}.",
+        "According to your computer, it's {date}.",
+        "The date today is {date}."
+      ]
+    },
+    {
+      "tag": "weather",
+      "category": "general",
+      "patterns": [
+        "what is the weather",
+        "how is the weather",
+        "will it rain today",
+        "is it hot today",
+        "weather today",
+        "weather forecast",
+        "is it cold outside",
+        "weather report"
+      ],
+      "responses": [
+        "I can't check live weather because I run fully offline. A weather app or website will give you an accurate forecast.",
+        "I don't have internet access, so I can't see the weather. Look outside the window, that's real-time data!",
+        "Weather needs a live data source and I work offline, so I can't tell you that one."
+      ]
+    },
+    {
+      "tag": "set_name",
+      "category": "general",
+      "patterns": [
+        "my name is",
+        "call me",
+        "you can call me",
+        "i am called",
+        "people call me",
+        "this is my name"
+      ],
+      "responses": [
+        "Nice to meet you, {name}! How can I help you today?",
+        "Great name, {name}! What would you like to talk about?",
+        "Hello {name}, I'll remember that for this chat."
+      ]
+    },
+    {
+      "tag": "get_name",
+      "category": "general",
+      "patterns": [
+        "what is my name",
+        "do you know my name",
+        "who am i",
+        "tell me my name",
+        "do you remember my name",
+        "remember my name"
+      ],
+      "responses": [
+        "Your name is {name}, of course!",
+        "You're {name}. I remember it from earlier."
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "category": "farewell",
+      "patterns": [
+        "bye",
+        "goodbye",
+        "see you",
+        "see you later",
+        "see you soon",
+        "good night",
+        "take care",
+        "talk to you later",
+        "i have to go",
+        "i am leaving",
+        "catch you later",
+        "bye bye",
+        "exit",
+        "quit",
+        "farewell",
+        "ttyl"
+      ],
+      "responses": [
+        "Goodbye! Keep coding and keep learning.",
+        "See you later! Come back anytime you want to chat.",
+        "Take care! It was nice talking to you.",
+        "Bye for now! Good luck with everything you're working on."
+      ]
+    },
+    {
+      "tag": "python_intro",
+      "category": "python",
+      "patterns": [
+        "python",
+        "what is python",
+        "tell me about python",
+        "explain python",
+        "why python",
+        "what is python used for",
+        "what can python do",
+        "python programming language",
+        "define python",
+        "is python good",
+        "why is python popular",
+        "introduction to python"
+      ],
+      "responses": [
+        "Python is a high-level, beginner-friendly programming language known for readable code. It's used for web development, data analysis, automation, AI and much more.",
+        "Python is a general-purpose language created by Guido van Rossum. Its simple syntax makes it a great first language and a favourite in data science and AI.",
+        "Python lets you write less code to get things done. People use it for scripting, websites, machine learning, testing and automation."
+      ]
+    },
+    {
+      "tag": "python_install",
+      "category": "python",
+      "patterns": [
+        "how to install python",
+        "install python",
+        "download python",
+        "python setup",
+        "how do i get python",
+        "python installation",
+        "setup python on windows",
+        "install python on windows",
+        "python download"
+      ],
+      "responses": [
+        "Download the installer from python.org, run it, and tick 'Add Python to PATH' on the first screen. Then type python --version in a terminal to check.",
+        "On Windows, get the latest Python 3 from python.org and enable 'Add Python to PATH' during setup. VS Code with the Python extension makes a nice editor.",
+        "Install Python from python.org, then open Command Prompt and run python --version. If it prints a version number, you're ready."
+      ]
+    },
+    {
+      "tag": "python_pip",
+      "category": "python",
+      "patterns": [
+        "what is pip",
+        "how to use pip",
+        "install python packages",
+        "how to install libraries",
+        "pip install",
+        "python package manager",
+        "install a library in python",
+        "what is a python package",
+        "how to install nltk"
+      ],
+      "responses": [
+        "pip is Python's package manager. Run pip install package_name in the terminal to download a library, for example pip install nltk.",
+        "Use pip to install libraries. pip install requests adds the requests library, and pip list shows what you already have.",
+        "Packages are installed with pip. A requirements.txt file lets you install many at once using pip install -r requirements.txt."
+      ]
+    },
+    {
+      "tag": "python_data_types",
+      "category": "python",
+      "patterns": [
+        "what are python data types",
+        "data types in python",
+        "python datatypes",
+        "types of variables in python",
+        "what is a variable in python",
+        "python variables",
+        "int float string",
+        "basic data types",
+        "python variable types"
+      ],
+      "responses": [
+        "Common Python data types are int, float, str, bool, list, tuple, dict and set. Python decides the type from the value you assign.",
+        "A variable is just a name for a value, like age = 21. Python figures out the type itself, so you don't declare it.",
+        "The basics are numbers (int, float), text (str), True or False (bool) and collections such as list, tuple, dict and set."
+      ]
+    },
+    {
+      "tag": "python_list_tuple",
+      "category": "python",
+      "patterns": [
+        "difference between list and tuple",
+        "list vs tuple",
+        "what is a list in python",
+        "what is a tuple",
+        "python list",
+        "python tuple",
+        "list and tuple difference",
+        "when to use tuple",
+        "are tuples immutable"
+      ],
+      "responses": [
+        "A list is changeable (mutable) and written with square brackets. A tuple is fixed (immutable) and written with round brackets. Use tuples for data that shouldn't change.",
+        "Lists let you add, remove and edit items. Tuples can't be modified after creation, which makes them a bit faster and safer for constant data.",
+        "Quick rule: use a list when the content will change, and a tuple when it should stay the same."
+      ]
+    },
+    {
+      "tag": "python_dictionary",
+      "category": "python",
+      "patterns": [
+        "what is a dictionary in python",
+        "python dictionary",
+        "python dict",
+        "how does a dictionary work",
+        "key value pairs in python",
+        "explain dict in python",
+        "what is dict",
+        "what is a set in python"
+      ],
+      "responses": [
+        "A dictionary stores key-value pairs, like student = {'name': 'Asha', 'age': 21}. You read a value with student['name'].",
+        "Dictionaries map keys to values and give very fast lookups. They're perfect for things like JSON data and counters.",
+        "In Python a dict is written with curly braces. Keys must be unique and unchangeable, such as strings or numbers."
+      ]
+    },
+    {
+      "tag": "python_loops",
+      "category": "python",
+      "patterns": [
+        "what is a loop",
+        "python loops",
+        "for loop in python",
+        "while loop in python",
+        "how to use for loop",
+        "explain loops",
+        "difference between for and while",
+        "how do loops work",
+        "what is iteration"
+      ],
+      "responses": [
+        "Loops repeat code. A for loop goes through items in a sequence, while a while loop keeps running as long as a condition is True.",
+        "Use for when you know what you're looping over, like for name in names. Use while when you repeat until something changes.",
+        "A loop saves you from writing the same line again and again. Be careful with while loops, since a condition that never turns False runs forever."
+      ]
+    },
+    {
+      "tag": "python_functions",
+      "category": "python",
+      "patterns": [
+        "what is a function in python",
+        "python functions",
+        "how to define a function",
+        "what is def in python",
+        "explain functions",
+        "what is a return statement",
+        "function parameters",
+        "how to create a function",
+        "what is a lambda"
+      ],
+      "responses": [
+        "A function is a reusable block of code. You define it with def, give it parameters, and use return to send a result back.",
+        "Functions keep your code organised. Write def greet(name): and call it with greet('Sam') whenever you need it.",
+        "Use a function whenever you repeat the same logic. A lambda is just a tiny one-line anonymous function."
+      ]
+    },
+    {
+      "tag": "python_oop",
+      "category": "python",
+      "patterns": [
+        "what is oop",
+        "object oriented programming",
+        "what is a class in python",
+        "python classes",
+        "what is an object",
+        "explain oop in python",
+        "what is inheritance",
+        "what is self in python",
+        "python class and object"
+      ],
+      "responses": [
+        "OOP organises code around objects. A class is the blueprint, and an object is one thing built from it. Python supports it with the class keyword.",
+        "In a class, self refers to the current object. Inheritance lets one class reuse and extend another class.",
+        "Think of a Car class as the design and your own car as an object. The four main ideas are encapsulation, inheritance, polymorphism and abstraction."
+      ]
+    },
+    {
+      "tag": "python_libraries",
+      "category": "python",
+      "patterns": [
+        "popular python libraries",
+        "best python libraries",
+        "which libraries should i learn",
+        "python libraries for data science",
+        "useful python modules",
+        "what is numpy",
+        "what is pandas",
+        "what is matplotlib",
+        "list of python libraries",
+        "python frameworks"
+      ],
+      "responses": [
+        "Popular ones are NumPy for arrays, Pandas for tables, Matplotlib for charts, scikit-learn for machine learning, and Flask or Django for web apps.",
+        "For data work learn NumPy, Pandas and Matplotlib. For NLP try NLTK or spaCy. For web apps look at Flask and Django.",
+        "Pandas handles dataframes, NumPy does fast math, and requests fetches web data. Pick based on what you want to build."
+      ]
+    },
+    {
+      "tag": "python_errors",
+      "category": "python",
+      "patterns": [
+        "how to fix python errors",
+        "python error",
+        "what is a syntax error",
+        "what is an exception",
+        "how to debug python",
+        "what is try except",
+        "how to handle errors in python",
+        "my code is not working",
+        "debugging tips",
+        "how to debug code"
+      ],
+      "responses": [
+        "Read the error message from the bottom up. It tells you the error type and the line number. A try-except block lets your program handle errors without crashing.",
+        "A SyntaxError means the code is written incorrectly, while an exception happens while the program runs. Use print statements or a debugger to track the bug.",
+        "Debugging tip: reproduce the problem, read the traceback, check your assumptions, and test small parts at a time."
+      ]
+    },
+    {
+      "tag": "python_file_handling",
+      "category": "python",
+      "patterns": [
+        "how to read a file in python",
+        "python file handling",
+        "how to open a file",
+        "what is with open",
+        "how to write to a file",
+        "read json in python",
+        "what is json",
+        "how to work with json",
+        "file handling in python"
+      ],
+      "responses": [
+        "Use with open('data.txt') as file: and then file.read(). The with statement closes the file for you automatically.",
+        "Files are opened with open() in modes like 'r' to read, 'w' to write and 'a' to append. JSON files can be loaded with the json module.",
+        "JSON is a text format for structured data. In Python, json.load(file) turns it into dictionaries and lists, which is exactly how this chatbot loads its intents."
+      ]
+    },
+    {
+      "tag": "python_vs_java",
+      "category": "python",
+      "patterns": [
+        "python vs java",
+        "difference between python and java",
+        "which is better python or java",
+        "python or java",
+        "python vs c++",
+        "is python better than java",
+        "python compared to c",
+        "which language should i learn first"
+      ],
+      "responses": [
+        "Python is dynamically typed with short, readable syntax, while Java is statically typed and needs more code but is very common in large enterprise systems. Python is usually easier for beginners.",
+        "Python is great for quick development, data science and AI. Java and C++ often win on raw speed and are common in big applications and games.",
+        "For a first language I'd suggest Python because it's easy to read. You can learn Java or C++ later once the concepts are clear."
+      ]
+    },
+    {
+      "tag": "python_learning_path",
+      "category": "python",
+      "patterns": [
+        "how to learn python",
+        "how can i learn python fast",
+        "python roadmap",
+        "python for beginners",
+        "best way to learn python",
+        "python learning path",
+        "where to start with python",
+        "i want to learn python",
+        "python tutorial",
+        "how to become good at python"
+      ],
+      "responses": [
+        "Start with the basics: variables, loops, functions and lists. Then build small projects like a calculator, a to-do app or a quiz game. Practice daily, even 30 minutes helps.",
+        "A simple path: basics, then data structures, then file handling, then OOP, then a library such as Pandas or Tkinter, and finally a project you can show.",
+        "The best way to learn Python is to write code. Follow a tutorial, then immediately build something with what you learned."
+      ]
+    },
+    {
+      "tag": "python_tkinter",
+      "category": "python",
+      "patterns": [
+        "what is tkinter",
+        "tkinter in python",
+        "how to make a gui in python",
+        "python gui",
+        "python desktop app",
+        "gui library for python",
+        "tkinter tutorial",
+        "how to build a desktop app"
+      ],
+      "responses": [
+        "Tkinter is Python's built-in library for desktop GUIs. It gives you windows, buttons, labels, text boxes and more. This chat window was made with it!",
+        "To build a desktop app in Python you can use Tkinter, which comes with Python itself. PyQt and Kivy are other options.",
+        "Tkinter works with widgets like Label, Entry and Button arranged in a window with pack, grid or place."
+      ]
+    },
+    {
+      "tag": "ai_intro",
+      "category": "ai",
+      "patterns": [
+        "ai",
+        "what is ai",
+        "what is artificial intelligence",
+        "explain artificial intelligence",
+        "define ai",
+        "tell me about ai",
+        "artificial intelligence meaning",
+        "how does ai work",
+        "what is the use of ai"
+      ],
+      "responses": [
+        "Artificial Intelligence is the field of making computers perform tasks that normally need human intelligence, like understanding language, recognising images and making decisions.",
+        "AI means building systems that can learn, reason or make decisions. Examples are voice assistants, recommendation systems and spam filters.",
+        "In simple words, AI is teaching machines to act smartly. It ranges from basic rule-based programs to advanced learning models."
+      ]
+    },
+    {
+      "tag": "ml_intro",
+      "category": "ai",
+      "patterns": [
+        "what is machine learning",
+        "machine learning",
+        "explain machine learning",
+        "define machine learning",
+        "tell me about ml",
+        "ml meaning",
+        "how does machine learning work",
+        "what is ml",
+        "types of machine learning",
+        "supervised and unsupervised learning"
+      ],
+      "responses": [
+        "Machine learning is a part of AI where computers learn patterns from data instead of being told every rule. The main types are supervised, unsupervised and reinforcement learning.",
+        "In ML you give an algorithm lots of examples and it learns to predict or classify new data. Spam detection is a classic example.",
+        "Supervised learning uses labelled data, unsupervised learning finds hidden groups in unlabelled data, and reinforcement learning learns by reward and penalty."
+      ]
+    },
+    {
+      "tag": "deep_learning",
+      "category": "ai",
+      "patterns": [
+        "what is deep learning",
+        "deep learning",
+        "what is a neural network",
+        "explain neural networks",
+        "neural network",
+        "what is cnn",
+        "what is rnn",
+        "difference between ml and deep learning",
+        "what is a transformer model",
+        "how do neural networks work"
+      ],
+      "responses": [
+        "Deep learning uses neural networks with many layers to learn complex patterns, especially from images, audio and text.",
+        "A neural network is made of connected nodes called neurons arranged in layers. It adjusts its weights while training to reduce errors.",
+        "Deep learning is a subset of machine learning. It needs more data and computing power but can handle tasks like face recognition and translation."
+      ]
+    },
+    {
+      "tag": "nlp_intro",
+      "category": "ai",
+      "patterns": [
+        "what is nlp",
+        "natural language processing",
+        "explain nlp",
+        "tell me about nlp",
+        "define nlp",
+        "what is natural language processing",
+        "nlp meaning",
+        "uses of nlp",
+        "applications of nlp",
+        "nlp tasks"
+      ],
+      "responses": [
+        "NLP stands for Natural Language Processing. It's the area of AI that helps computers understand, interpret and generate human language.",
+        "NLP powers chatbots, translators, voice assistants, spam filters and sentiment analysis tools.",
+        "Natural Language Processing turns messy human text into something a program can work with, using steps like tokenization, stemming and tagging."
+      ]
+    },
+    {
+      "tag": "nltk_info",
+      "category": "ai",
+      "patterns": [
+        "what is nltk",
+        "nltk",
+        "tell me about nltk",
+        "explain nltk",
+        "natural language toolkit",
+        "what is nltk used for",
+        "nltk library",
+        "why use nltk",
+        "nltk features"
+      ],
+      "responses": [
+        "NLTK is the Natural Language Toolkit, a Python library for working with text. It offers tokenizers, stemmers, lemmatizers, stopword lists, POS taggers and many corpora.",
+        "NLTK is great for learning NLP. I use it to tokenize your sentences, remove stopwords and lemmatize words before matching them with my intents.",
+        "It's a popular open-source Python library for language processing, widely used in teaching and research."
+      ]
+    },
+    {
+      "tag": "tokenization",
+      "category": "ai",
+      "patterns": [
+        "what is tokenization",
+        "explain tokenization",
+        "tokenizer",
+        "what is a token",
+        "how does tokenization work",
+        "word tokenize",
+        "tokenization in nlp",
+        "define token"
+      ],
+      "responses": [
+        "Tokenization splits text into smaller pieces called tokens, usually words or sentences. For example, 'I love Python' becomes ['I', 'love', 'Python'].",
+        "A token is one unit of text. In NLTK you can use word_tokenize for words and sent_tokenize for sentences.",
+        "Tokenization is usually the first NLP step, because every later step works on individual tokens."
+      ]
+    },
+    {
+      "tag": "stemming_lemmatization",
+      "category": "ai",
+      "patterns": [
+        "what is stemming",
+        "what is lemmatization",
+        "difference between stemming and lemmatization",
+        "stemming vs lemmatization",
+        "explain lemmatization",
+        "explain stemming",
+        "what is a lemma",
+        "lemmatizer",
+        "stemmer"
+      ],
+      "responses": [
+        "Stemming chops word endings to get a root, like 'running' to 'run', but it can produce non-words. Lemmatization uses a dictionary to return a real base word, like 'better' to 'good'.",
+        "Lemmatization is slower but more accurate than stemming. This chatbot uses the WordNet lemmatizer from NLTK.",
+        "Both reduce words to a common form so that 'learning', 'learned' and 'learns' can be treated as the same idea."
+      ]
+    },
+    {
+      "tag": "stopwords",
+      "category": "ai",
+      "patterns": [
+        "what are stopwords",
+        "what is a stop word",
+        "explain stopwords",
+        "stop words in nlp",
+        "why remove stopwords",
+        "stopword removal",
+        "list of stopwords"
+      ],
+      "responses": [
+        "Stopwords are very common words like 'the', 'is' and 'and' that carry little meaning on their own. Removing them lets the important words stand out.",
+        "NLTK has a ready list of English stopwords. I remove them from your message but keep useful question words like 'what' and 'how'.",
+        "Filtering stopwords reduces noise and makes matching faster, though in some tasks they still matter."
+      ]
+    },
+    {
+      "tag": "chatbot_info",
+      "category": "ai",
+      "patterns": [
+        "what is a chatbot",
+        "how do chatbots work",
+        "types of chatbots",
+        "explain chatbot",
+        "how to build a chatbot",
+        "chatbot meaning",
+        "rule based chatbot",
+        "what is an intent",
+        "what are intents in chatbot",
+        "how to make a chatbot"
+      ],
+      "responses": [
+        "A chatbot is a program that talks with users in natural language. Simple ones are rule or pattern based, while advanced ones use machine learning.",
+        "An intent is what the user wants to say or do, like greeting or asking about Python. A chatbot detects the intent and replies with a matching response.",
+        "To build a basic chatbot: collect intents in JSON, clean the text with NLP, match it to the closest intent, and pick a reply. That's exactly how I work."
+      ]
+    },
+    {
+      "tag": "data_science",
+      "category": "ai",
+      "patterns": [
+        "what is data science",
+        "explain data science",
+        "data science meaning",
+        "what is a data scientist",
+        "what is big data",
+        "what is data analysis",
+        "what is data mining",
+        "data science vs machine learning"
+      ],
+      "responses": [
+        "Data science combines statistics, programming and domain knowledge to find useful insights in data.",
+        "A data scientist collects and cleans data, explores it, builds models and explains the results. Python, SQL and visualisation tools are common.",
+        "Big data means datasets so large or fast-moving that normal tools struggle with them, so special systems are used."
+      ]
+    },
+    {
+      "tag": "ai_future",
+      "category": "ai",
+      "patterns": [
+        "will ai take my job",
+        "will ai replace humans",
+        "future of ai",
+        "is ai dangerous",
+        "will ai take over the world",
+        "ai jobs",
+        "is ai a threat",
+        "what is the future of artificial intelligence",
+        "will robots replace jobs"
+      ],
+      "responses": [
+        "AI will change many jobs, but it will also create new ones. People who learn to work alongside AI tools will have an advantage.",
+        "AI is a powerful tool, not magic. It needs humans to guide it, check it and use it responsibly.",
+        "The future of AI looks bright, but it needs careful rules around safety, fairness and privacy. Learning skills like programming and critical thinking keeps you ready."
+      ]
+    },
+    {
+      "tag": "ai_ethics",
+      "category": "ai",
+      "patterns": [
+        "what is ai ethics",
+        "ethical ai",
+        "what is ai bias",
+        "bias in ai",
+        "responsible ai",
+        "is ai fair",
+        "ai privacy concerns",
+        "what is a deepfake",
+        "what is explainable ai"
+      ],
+      "responses": [
+        "AI ethics is about building and using AI fairly, safely and transparently. Bias in training data is a big concern because models can copy unfair patterns.",
+        "Responsible AI means protecting privacy, avoiding bias, being able to explain decisions and keeping humans in control.",
+        "A model is only as fair as its data. If the data is biased, the results can be biased too, so testing and diversity are important."
+      ]
+    },
+    {
+      "tag": "ai_tools_models",
+      "category": "ai",
+      "patterns": [
+        "what is chatgpt",
+        "what is a large language model",
+        "what is llm",
+        "what is generative ai",
+        "what is a language model",
+        "difference between you and chatgpt",
+        "are you like chatgpt",
+        "what is gpt",
+        "how do llms work"
+      ],
+      "responses": [
+        "A large language model is a neural network trained on huge amounts of text to predict and generate language. Generative AI creates new text, images or audio.",
+        "I'm much simpler than a large language model. I match your words to patterns in a JSON file, while an LLM learns language from massive data.",
+        "LLMs like GPT are trained on billions of words. I'm a small NLTK project, but my pipeline shows the basic ideas of NLP."
+      ]
+    },
+    {
+      "tag": "tech_cloud",
+      "category": "technology",
+      "patterns": [
+        "what is cloud computing",
+        "explain cloud computing",
+        "what is the cloud",
+        "what is aws",
+        "cloud storage",
+        "types of cloud services",
+        "what is saas",
+        "what is azure",
+        "cloud computing meaning"
+      ],
+      "responses": [
+        "Cloud computing means using servers, storage and software over the internet instead of owning the hardware. AWS, Azure and Google Cloud are big providers.",
+        "Cloud services come in three main models: IaaS for infrastructure, PaaS for platforms and SaaS for ready-made software.",
+        "With the cloud you pay for what you use and can scale up or down quickly, so you don't need your own data centre."
+      ]
+    },
+    {
+      "tag": "tech_cybersecurity",
+      "category": "technology",
+      "patterns": [
+        "what is cybersecurity",
+        "explain cyber security",
+        "what is hacking",
+        "how to stay safe online",
+        "what is phishing",
+        "what is a firewall",
+        "what is malware",
+        "what is encryption",
+        "how to create a strong password",
+        "what is a vpn"
+      ],
+      "responses": [
+        "Cybersecurity protects systems, networks and data from attacks. Basics include strong unique passwords, two-factor authentication and regular updates.",
+        "Phishing tricks people into sharing private details through fake emails or sites. Always check the sender and the link before clicking.",
+        "Encryption scrambles data so only authorised people can read it, and a firewall filters unwanted network traffic."
+      ]
+    },
+    {
+      "tag": "tech_git",
+      "category": "technology",
+      "patterns": [
+        "what is git",
+        "what is github",
+        "git commands",
+        "how to use git",
+        "difference between git and github",
+        "version control",
+        "what is a repository",
+        "git commit",
+        "git push",
+        "what is version control"
+      ],
+      "responses": [
+        "Git is a version control system that tracks changes in your code. GitHub is a website that hosts Git repositories online.",
+        "The basic Git flow is git add to stage files, git commit to save a snapshot, and git push to send it to GitHub.",
+        "Version control lets you go back to older code, work in branches and collaborate without overwriting each other's work."
+      ]
+    },
+    {
+      "tag": "tech_database",
+      "category": "technology",
+      "patterns": [
+        "what is a database",
+        "what is sql",
+        "sql vs nosql",
+        "what is mysql",
+        "what is mongodb",
+        "explain databases",
+        "what is a primary key",
+        "difference between sql and nosql",
+        "database meaning",
+        "what is dbms"
+      ],
+      "responses": [
+        "A database stores data in an organised way so it can be searched and updated quickly. SQL is the language used to query relational databases like MySQL and PostgreSQL.",
+        "SQL databases use tables with rows and columns. NoSQL ones like MongoDB store flexible documents and suit changing data.",
+        "A primary key is a column that uniquely identifies each row in a table."
+      ]
+    },
+    {
+      "tag": "tech_internet_web",
+      "category": "technology",
+      "patterns": [
+        "what is the internet",
+        "how does the internet work",
+        "what is an ip address",
+        "what is html",
+        "what is web development",
+        "frontend vs backend",
+        "what is an api",
+        "what is http",
+        "what is a website",
+        "what is a server"
+      ],
+      "responses": [
+        "The internet is a global network of connected computers. Websites are stored on servers, and your browser requests them using HTTP.",
+        "Frontend is what users see, built with HTML, CSS and JavaScript. Backend is the logic and database behind it, often written in Python, Java or Node.js.",
+        "An API is a way for two programs to talk to each other. For example, a weather app asks a weather API for data."
+      ]
+    },
+    {
+      "tag": "tech_os_hardware",
+      "category": "technology",
+      "patterns": [
+        "what is an operating system",
+        "windows vs linux",
+        "what is linux",
+        "what is ram",
+        "what is a cpu",
+        "difference between ram and rom",
+        "what is a gpu",
+        "what is an ssd",
+        "explain operating system",
+        "what is a compiler"
+      ],
+      "responses": [
+        "An operating system manages the hardware and software of a computer. Windows, Linux and macOS are common ones.",
+        "RAM is fast temporary memory used by running programs, while storage like an SSD keeps your files permanently.",
+        "The CPU runs general instructions and the GPU handles many parallel calculations, which is why GPUs are popular for graphics and AI."
+      ]
+    },
+    {
+      "tag": "tech_programming_general",
+      "category": "technology",
+      "patterns": [
+        "what is programming",
+        "what is an algorithm",
+        "what is coding",
+        "what is a data structure",
+        "what is a programming language",
+        "what is open source",
+        "what is software engineering",
+        "what is an ide",
+        "best code editor",
+        "what is vs code"
+      ],
+      "responses": [
+        "Programming is writing instructions that a computer can follow. An algorithm is a step by step method to solve a problem.",
+        "Data structures like lists, stacks, queues and trees organise data so programs can use it efficiently.",
+        "VS Code is a free and popular code editor from Microsoft. With the Python extension it's a comfortable place to start."
+      ]
+    },
+    {
+      "tag": "tech_new_trends",
+      "category": "technology",
+      "patterns": [
+        "what is blockchain",
+        "what is iot",
+        "internet of things",
+        "what is 5g",
+        "latest technology trends",
+        "future technology",
+        "what is quantum computing",
+        "what is augmented reality",
+        "what is cryptocurrency",
+        "emerging technologies"
+      ],
+      "responses": [
+        "Some big trends are AI, cloud computing, the Internet of Things, 5G, blockchain and quantum computing.",
+        "IoT connects everyday devices like watches and sensors to the internet. Blockchain is a shared, tamper-resistant digital ledger.",
+        "Quantum computers use qubits to attack certain problems very differently from normal computers, but they're still mostly experimental."
+      ]
+    },
+    {
+      "tag": "edu_study_tips",
+      "category": "education",
+      "patterns": [
+        "how to study effectively",
+        "study tips",
+        "how to study better",
+        "how to focus on studies",
+        "best way to study",
+        "how to improve concentration",
+        "how to remember what i study",
+        "how to manage study time",
+        "tips for studying",
+        "how to study for long hours"
+      ],
+      "responses": [
+        "Try the Pomodoro method: study for 25 minutes, then take a 5 minute break. Keep your phone away and write short notes in your own words.",
+        "Active recall works better than re-reading. Close the book and try to explain the topic from memory, then check what you missed.",
+        "Plan your day, study the hardest subject when you're fresh, and revise at spaced intervals. Sleep is part of studying too!"
+      ]
+    },
+    {
+      "tag": "edu_exams",
+      "category": "education",
+      "patterns": [
+        "how to prepare for exams",
+        "exam tips",
+        "i am afraid of exams",
+        "how to score good marks",
+        "exam preparation",
+        "how to reduce exam stress",
+        "exam fear",
+        "how to revise quickly",
+        "last minute exam tips",
+        "i have an exam tomorrow"
+      ],
+      "responses": [
+        "Start with the syllabus and past papers, revise key topics first, and practise writing answers under time limits. Get a good night's sleep before the exam.",
+        "Exam stress is normal. Make a simple timetable, revise in short sessions, and don't compare yourself with others.",
+        "Before the exam, go through summaries and formulas instead of learning new topics. Stay calm and read every question carefully."
+      ]
+    },
+    {
+      "tag": "edu_career_it",
+      "category": "education",
+      "patterns": [
+        "how to get a job in it",
+        "career in software development",
+        "how to become a software developer",
+        "how to become a data scientist",
+        "which career is best in tech",
+        "career advice",
+        "it jobs for freshers",
+        "how to get a job as a fresher",
+        "how to become an ai engineer",
+        "career options after engineering"
+      ],
+      "responses": [
+        "Pick a direction like web development, data science or AI, learn the core skills, and build a few projects. Put them on GitHub and keep your resume simple and honest.",
+        "Freshers should focus on one language, data structures, a couple of real projects and an internship. Practise interview questions regularly.",
+        "To become an AI engineer, learn Python, maths basics, machine learning and a framework such as scikit-learn or TensorFlow, then build projects with real data."
+      ]
+    },
+    {
+      "tag": "edu_internship",
+      "category": "education",
+      "patterns": [
+        "how to get an internship",
+        "internship tips",
+        "what is an internship",
+        "how to find an internship",
+        "how to prepare for an internship",
+        "internship for students",
+        "how to do well in an internship",
+        "internship resume",
+        "internship advice"
+      ],
+      "responses": [
+        "Build a small portfolio, keep your resume to one page, and apply on LinkedIn, Internshala and company career pages. Reach out politely to mentors too.",
+        "During an internship, ask questions, take notes, finish tasks on time and ask for feedback. Your attitude counts as much as your skills.",
+        "An internship is a short work experience that lets students apply what they learned. Even a small real project makes you stand out."
+      ]
+    },
+    {
+      "tag": "edu_resources",
+      "category": "education",
+      "patterns": [
+        "best websites to learn coding",
+        "free resources to learn programming",
+        "where can i learn online",
+        "online courses",
+        "best youtube channels for coding",
+        "free coding courses",
+        "learning resources",
+        "where to learn data science",
+        "recommend a course",
+        "online learning platforms"
+      ],
+      "responses": [
+        "Some free places to learn are freeCodeCamp, W3Schools, the official Python docs, Kaggle Learn, CS50 on edX and many YouTube channels.",
+        "For Python and AI, try the official Python tutorial, Kaggle's micro-courses and the free NLTK book. Add practice on HackerRank or LeetCode.",
+        "Coursera, edX and NPTEL offer good structured courses, and you can often audit them for free."
+      ]
+    },
+    {
+      "tag": "edu_coding_practice",
+      "category": "education",
+      "patterns": [
+        "how to practice coding",
+        "how to improve coding skills",
+        "project ideas for beginners",
+        "python project ideas",
+        "what projects should i build",
+        "how to learn data structures",
+        "how to get better at programming",
+        "coding practice websites",
+        "mini project ideas",
+        "beginner projects"
+      ],
+      "responses": [
+        "Solve a few problems daily on HackerRank or LeetCode, and build small projects: a calculator, a to-do list, a quiz game or a weather app.",
+        "Project ideas: expense tracker, password generator, number guessing game, simple web scraper or a chatbot like me.",
+        "Learn by building. Pick a tiny idea, finish it, then improve it step by step. Data structures make more sense once you've used them in a project."
+      ]
+    },
+    {
+      "tag": "edu_college_degree",
+      "category": "education",
+      "patterns": [
+        "which course should i choose",
+        "is engineering good",
+        "should i do mca or mtech",
+        "best course after 12th",
+        "is a degree necessary",
+        "should i do a masters",
+        "which stream should i choose",
+        "is computer science a good field",
+        "higher education advice"
+      ],
+      "responses": [
+        "Choose a course that matches your interest and the careers you can imagine for yourself. Computer science has strong opportunities, but passion and practice matter more than the title.",
+        "A degree helps, but skills and projects make the difference in tech. Talk to seniors and mentors before deciding on higher studies.",
+        "Think about what you enjoy solving, check the syllabus and placements, and then decide. There's no single perfect path."
+      ]
+    },
+    {
+      "tag": "motivation_general",
+      "category": "motivation",
+      "patterns": [
+        "motivate me",
+        "i need motivation",
+        "give me some motivation",
+        "inspire me",
+        "say something inspiring",
+        "motivational quote",
+        "i need inspiration",
+        "encourage me",
+        "give me a quote",
+        "i want to be successful",
+        "cheer me up",
+        "motivation",
+        "inspiration",
+        "i want motivation",
+        "need some motivation",
+        "give me some inspiration"
+      ],
+      "responses": [
+        "Small steps every day beat big plans you never start. You're closer than you think.",
+        "Every expert was once a beginner. Keep going, and progress will show up in time.",
+        "Don't wait for motivation. Start for five minutes and the energy usually follows.",
+        "You don't need to be perfect, you just need to be consistent."
+      ]
+    },
+    {
+      "tag": "motivation_failure",
+      "category": "motivation",
+      "patterns": [
+        "i failed",
+        "i failed my exam",
+        "i keep failing",
+        "i feel like giving up",
+        "i want to quit",
+        "i am not good enough",
+        "i made a mistake",
+        "i lost my job",
+        "i was rejected",
+        "i feel like a failure",
+        "failure"
+      ],
+      "responses": [
+        "Failing isn't the end, it's feedback. Figure out what went wrong, adjust your approach and try again.",
+        "I'm sorry it didn't go as planned. Many successful people failed several times before getting there. Take a rest, then restart with a fresh plan.",
+        "One setback doesn't define you. Be kind to yourself and take the next small step."
+      ]
+    },
+    {
+      "tag": "motivation_procrastination",
+      "category": "motivation",
+      "patterns": [
+        "i procrastinate",
+        "how to stop procrastinating",
+        "i am lazy",
+        "i can't focus",
+        "i am distracted",
+        "how to stay consistent",
+        "how to build good habits",
+        "how to be disciplined",
+        "how to stay productive",
+        "i don't feel like studying",
+        "i feel unmotivated"
+      ],
+      "responses": [
+        "Try the two minute rule: start the task for just two minutes. Starting is usually the hardest part.",
+        "Break your work into tiny tasks, remove distractions like notifications, and reward yourself after finishing. Habits grow from consistency, not intensity.",
+        "Set one clear goal for today, write it down and do it first. A simple routine beats waiting for the perfect mood."
+      ]
+    },
+    {
+      "tag": "motivation_confidence",
+      "category": "motivation",
+      "patterns": [
+        "how to be confident",
+        "i lack confidence",
+        "i am nervous",
+        "how to overcome fear",
+        "i am scared of interviews",
+        "how to speak confidently",
+        "how to deal with nervousness",
+        "i have stage fear",
+        "how to improve self confidence",
+        "i feel shy"
+      ],
+      "responses": [
+        "Confidence comes from preparation and practice. Rehearse out loud, start with small audiences and remember that nervousness means you care.",
+        "Everyone feels nervous before something important. Breathe slowly, focus on what you know and treat each attempt as practice.",
+        "You don't have to feel confident to act confident. Do it a little scared and it gets easier every time."
+      ]
+    },
+    {
+      "tag": "motivation_goals",
+      "category": "motivation",
+      "patterns": [
+        "how to set goals",
+        "how to achieve my goals",
+        "what should i do in life",
+        "i don't know what to do with my life",
+        "how to find my passion",
+        "how to be successful",
+        "how to plan my future",
+        "i feel lost",
+        "how to find purpose",
+        "what is the key to success"
+      ],
+      "responses": [
+        "Write one big goal and split it into weekly steps. Review your progress regularly and adjust when needed.",
+        "If you feel lost, try different things in small ways. Passion often appears after you spend time getting good at something.",
+        "Success usually comes from consistency, curiosity and patience. Focus on the next step instead of the whole staircase."
+      ]
+    }
+  ],
+  "fallback_responses": [
+    "Hmm, I'm not sure I understood that. Could you rephrase it? You can ask me about Python, AI, tech, studies or motivation.",
+    "I don't have an answer for that yet. Try asking something like 'what is machine learning?' or 'how do I learn Python?'.",
+    "That one is outside what I know right now. I'm still a small chatbot, so try a different question.",
+    "Sorry, I didn't catch that. Maybe use simpler words, or type 'help' to see what I can do.",
+    "I'm not certain what you mean. I'm good with topics like Python, NLP, Git, databases, careers and study tips."
+  ]
+}
