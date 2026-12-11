@@ -178,3 +178,10 @@ Replies are picked from several options, so your wording may differ from these s
 - English only.
 - Conversation memory is limited to the user's name.
 - Possible next steps: TF-IDF with cosine similarity, a scikit-learn classifier trained on the patterns, more intents, saving the chat history to a file, and unit tests.
+
+## System Architecture & Execution Flow
+
+![AI Chatbot System Architecture](image/089425ae-6d24-4150-95b5-eab5e0d08392.webp)
+
+### Functional Block Diagram
+![AI Chatbot Functional Block Diagram](image/69a32710-2b42-4131-b8d9-133e481a8c08.webp)
